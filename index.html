@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Framex | Dublin Creative Content Ecosystem</title>
+  <meta name="description" content="FRAMEX is a Dublin-based content ecosystem for creators, brands, businesses, production, marketing, social media, and premium websites.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- First-screen cinematic intro video. The homepage is revealed after end, skip, or fail. -->
+  <section class="intro" id="intro" aria-label="Framex intro video">
+    <video id="introVideo" autoplay muted playsinline preload="metadata">
+      <source src="assets/intro-video.mp4" type="video/mp4">
+    </video>
+    <div class="intro-overlay"></div>
+    <button class="intro-skip" id="introSkip" type="button">Skip</button>
+  </section>
+
+  <div class="site-shell" id="siteShell" aria-hidden="true">
+    <div class="background-depth" aria-hidden="true">
+      <div class="grain"></div>
+      <div class="bg-light bg-orange"></div>
+      <div class="bg-light bg-blue"></div>
+      <div class="bg-ray bg-ray-one"></div>
+      <div class="bg-ray bg-ray-two"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+
+    <header class="navbar" id="navbar">
+      <a class="brand magnetic" href="#home" aria-label="Framex home">
+        <img src="assets/framex-logo.png" alt="Framex Studios logo">
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Studios</a>
+        <a href="#services">Digitals</a>
+        <a href="#services">Websites</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="book-now magnetic" href="#contact">Book Now</a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-aurora hero-aurora-orange"></div>
+        <div class="hero-aurora hero-aurora-blue"></div>
+
+        <div class="hero-inner">
+          <div class="hero-content">
+            <p class="hero-label reveal">Creative Production &bull; Dublin, Ireland</p>
+            <h1 class="hero-title reveal">
+              <span class="hero-word">Where</span> <span class="hero-word accent">Stories</span><br>
+              <span class="hero-word">Come</span> <span class="hero-word">Alive.</span>
+            </h1>
+            <p class="hero-copy reveal">Framex Studios is a premium creative ecosystem specialising in cinematic productions, podcasts, commercial films, digital marketing and modern web experiences.</p>
+            <div class="hero-actions reveal">
+              <a class="btn btn-primary magnetic" href="#contact"><span>Start a Project</span></a>
+              <a class="btn btn-glass magnetic" href="#portfolio"><span>View Our Work</span></a>
+            </div>
+          </div>
+
+          <div class="hero-media-wrap reveal">
+            <div class="floating-card card-podcasts tilt-card">Premium Podcasts</div>
+            <div class="floating-card card-films tilt-card">Commercial Films</div>
+            <div class="floating-card card-photo tilt-card">Photography</div>
+            <div class="floating-card card-web tilt-card">Website Development</div>
+            <div class="floating-card card-marketing tilt-card">Digital Marketing</div>
+
+            <div class="media-frame">
+              <div class="media-reflection"></div>
+              <video class="hero-video" autoplay muted loop playsinline preload="metadata">
+                <source src="assets/homepage-hero-video.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-marquee" aria-label="Framex capabilities">
+          <div class="hero-marquee-track">
+            <span>PODCAST PRODUCTION</span><i></i><span>COMMERCIAL FILMS</span><i></i><span>PHOTOGRAPHY</span><i></i><span>DIGITAL MARKETING</span><i></i><span>WEB DEVELOPMENT</span><i></i><span>SOCIAL CONTENT</span><i></i>
+            <span>PODCAST PRODUCTION</span><i></i><span>COMMERCIAL FILMS</span><i></i><span>PHOTOGRAPHY</span><i></i><span>DIGITAL MARKETING</span><i></i><span>WEB DEVELOPMENT</span><i></i><span>SOCIAL CONTENT</span><i></i>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-head service-head reveal">
+          <p class="eyebrow">WHAT WE DO</p>
+          <h2>Creative Solutions Under One Frame</h2>
+          <p>From cinematic productions to engaging social content and premium web experiences, we help brands tell better stories and grow with confidence.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card service-card-studio tilt-card reveal">
+            <div class="service-visual visual-studio" aria-hidden="true"><img src="assets/services-visual-studio.png" alt=""></div>
+            <span class="service-number">01</span>
+            <h3>Framex Studios</h3>
+            <ul>
+              <li>Content Production</li>
+              <li>Podcast Production</li>
+              <li>Commercial Films</li>
+              <li>Photography</li>
+              <li>Videography</li>
+              <li>Creative Campaigns</li>
+            </ul>
+            <a class="explore magnetic" href="#contact">Discover More<span aria-hidden="true"></span></a>
+          </article>
+          <article class="service-card service-card-socials tilt-card reveal">
+            <div class="service-visual visual-socials" aria-hidden="true"><img src="assets/services-visual-socials.png" alt=""></div>
+            <span class="service-number">02</span>
+            <h3>Framex Socials</h3>
+            <ul>
+              <li>Social Media Management</li>
+              <li>Instagram Reels</li>
+              <li>Short-form Content</li>
+              <li>Content Strategy</li>
+              <li>Audience Growth</li>
+              <li>Brand Engagement</li>
+            </ul>
+            <a class="explore magnetic" href="#contact">Discover More<span aria-hidden="true"></span></a>
+          </article>
+          <article class="service-card service-card-web tilt-card reveal">
+            <div class="service-visual visual-web" aria-hidden="true"><img src="assets/services-visual-web.png" alt=""></div>
+            <span class="service-number">03</span>
+            <h3>Framex Website Developer</h3>
+            <ul>
+              <li>Business Websites</li>
+              <li>Landing Pages</li>
+              <li>Portfolio Websites</li>
+              <li>UI/UX Design</li>
+              <li>Responsive Development</li>
+              <li>Website Maintenance</li>
+            </ul>
+            <a class="explore magnetic" href="#contact">Discover More<span aria-hidden="true"></span></a>
+          </article>
+        </div>
+        <div class="service-feature-strip reveal" aria-label="Framex service values">
+          <div class="service-feature"><i class="feature-icon feature-excellence" aria-hidden="true"></i><span>Creative Excellence</span></div>
+          <div class="service-feature"><i class="feature-icon feature-production" aria-hidden="true"></i><span>Premium Production</span></div>
+          <div class="service-feature"><i class="feature-icon feature-solutions" aria-hidden="true"></i><span>Modern Solutions</span></div>
+          <div class="service-feature"><i class="feature-icon feature-focused" aria-hidden="true"></i><span>Client Focused</span></div>
+        </div>
+      </section>
+
+      <section class="framex-about-new section" aria-label="About Framex">
+        <div class="framex-about-new-copy reveal">
+          <p class="eyebrow">ABOUT FRAMEX</p>
+          <h2>WE DON&rsquo;T JUST<br>FOLLOW TRENDS &mdash;<br>WE SET THEM.</h2>
+          <p>With a passionate, global team (including creatives behind major brands like Royal Caribbean), an in-house studio, and a results-first approach, FRAMEX empowers you to <span>create</span>, <span>connect</span>, and <span>grow</span> &mdash; all under one roof.</p>
+        </div>
+        <div class="framex-about-new-stats" aria-label="Framex achievements">
+          <article class="framex-about-new-stat reveal">
+            <strong><span class="framex-count" data-count-to="19">0</span></strong>
+            <span>AWARDS</span>
+          </article>
+          <article class="framex-about-new-stat reveal">
+            <strong><span class="framex-count" data-count-to="33">0</span></strong>
+            <span>EXHIBITIONS</span>
+          </article>
+          <article class="framex-about-new-stat reveal">
+            <strong><span class="framex-count" data-count-to="87">0</span></strong>
+            <span>PROJECTS</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="client-words section" aria-label="Client testimonials">
+        <div class="client-words-head reveal">
+          <p class="eyebrow">CLIENT WORDS</p>
+          <h2>Stories From People<br>Who Worked With Framex</h2>
+        </div>
+        <div class="client-words-grid">
+          <article class="client-word-card reveal">
+            <div class="quote-icon" aria-hidden="true"></div>
+            <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>&ldquo;Framex transformed our brand presence with cinematic visuals and a clear creative direction.&rdquo;</p>
+            <cite>&mdash; George Atkinson</cite>
+          </article>
+          <article class="client-word-card reveal">
+            <div class="quote-icon" aria-hidden="true"></div>
+            <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>&ldquo;Their studio setup, production quality, and team coordination made the whole shoot feel premium.&rdquo;</p>
+            <cite>&mdash; Mollie Hope</cite>
+          </article>
+          <article class="client-word-card reveal">
+            <div class="quote-icon" aria-hidden="true"></div>
+            <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>&ldquo;From content to web presence, Framex helped us look more professional and connect better with our audience.&rdquo;</p>
+            <cite>&mdash; Client Partner</cite>
+          </article>
+        </div>
+      </section>
+
+      <section class="portfolio section" id="portfolio">
+        <div class="section-head reveal">
+          <p class="eyebrow">Portfolio Preview</p>
+          <h2>Cinematic placeholders for the work that sells the brand.</h2>
+        </div>
+        <div class="portfolio-grid">
+          <article class="thumb-card reveal"><div class="thumb wedding"></div><span class="play"></span><h3>Wedding Photography</h3></article>
+          <article class="thumb-card reveal"><div class="thumb studio"></div><span class="play"></span><h3>Studio Production</h3></article>
+          <article class="thumb-card reveal"><div class="thumb marketing"></div><span class="play"></span><h3>Digital Marketing</h3></article>
+          <article class="thumb-card reveal"><div class="thumb web"></div><span class="play"></span><h3>Web Development</h3></article>
+          <article class="thumb-card reveal"><div class="thumb fashion"></div><span class="play"></span><h3>Fashion Photography</h3></article>
+          <article class="thumb-card reveal"><div class="thumb social"></div><span class="play"></span><h3>Social Media Strategy</h3></article>
+        </div>
+      </section>
+
+      <section class="testimonials section">
+        <div class="section-head reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>What clients feel after the work lands.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial reveal">
+            <blockquote>“FRAMEX completely transformed our brand’s online presence. From the first shoot to the final campaign rollout, their team felt like an extension of ours — creative, strategic, and always on point.”</blockquote>
+            <figcaption>— George Atkinson</figcaption>
+          </figure>
+          <figure class="testimonial reveal">
+            <blockquote>“The studio setup is incredible — flexible, stylish, and well-equipped. We’ve shot everything from interviews to product campaigns here. FRAMEX is our go-to space in Dublin.”</blockquote>
+            <figcaption>— Mollie Hope</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="contact-intro reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let&rsquo;s Work Together</h2>
+        </div>
+        <form class="contact-form reveal">
+          <label><span>First Name</span><input type="text" name="first-name" autocomplete="given-name"></label>
+          <label><span>Last Name</span><input type="text" name="last-name" autocomplete="family-name"></label>
+          <label><span>Email Address</span><input type="email" name="email" autocomplete="email"></label>
+          <label><span>Phone Number</span><input type="tel" name="phone" autocomplete="tel"></label>
+          <label><span>Location</span><input type="text" name="location" autocomplete="address-level2"></label>
+          <label>
+            <span>Service</span>
+            <select name="service">
+              <option>Website Development</option>
+              <option>Studio</option>
+              <option>Digitals</option>
+              <option>Socials</option>
+            </select>
+          </label>
+          <button class="btn btn-primary magnetic" type="submit"><span>Submit</span></button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <img src="assets/framex-logo.png" alt="Framex Studios logo">
+        <p>Dublin-based creative ecosystem empowering brands and creators with impactful content, strategy, and digital solutions — all under one roof.</p>
+      </div>
+      <div class="footer-info">
+        <h3>Contact Info</h3>
+        <a href="mailto:studios@framex.ie">studios@framex.ie</a>
+        <a href="tel:+353892391240">+353 8923 91240</a>
+        <p>UNIT 69 BLOCK 4 WESTERN PARKWAY BUSINESS CENTRE, BALLYMOUNT DRIVE, BALLYMOUNT INDUSTRIAL ESTATE, DUBLIN 12, D12 VX22</p>
+      </div>
+      <div class="footer-links">
+        <h3>Other Info</h3>
+        <a href="#home">Privacy Policy</a>
+        <a href="#home">Terms &amp; Conditions</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+      <div class="footer-socials">
+        <h3>Follow Us</h3>
+        <a href="#home">Instagram</a>
+        <a href="#home">Facebook</a>
+        <a href="#home">Pinterest</a>
+        <a href="#home">Flickr</a>
+        <a href="#home">500px</a>
+      </div>
+      <p class="copyright">2026 Framex. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
